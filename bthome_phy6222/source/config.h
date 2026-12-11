@@ -65,7 +65,7 @@
 #define DEVICE_TN6ATAG3 43
 
 #ifndef DEVICE
-#define DEVICE		DEVICE_TH04
+#define DEVICE		DEVICE_THB2
 #endif
 
 // supported services by the device (bits)
@@ -122,12 +122,16 @@
 #define DEV_SERVICES (OTA_TYPE \
 		| SERVICE_THS \
 		| SERVICE_KEY \
-		| SERVICE_HISTORY \
 		| SERVICE_TH_TRG \
 		| SERVICE_RDS \
 		| SERVICE_BINDKEY \
 )
 #endif
+
+//		| SERVICE_HISTORY
+
+#define FLASH_SIZE	(256*1024)
+
 
 #define PERIOD_BEACON_EVENT 120
 
@@ -518,8 +522,8 @@
 #define ADC_PIN				GPIO_P11
 #define ADC_VBAT_CHL		VBAT_ADC_P11
 
-#define GPIO_KEY	GPIO_P15
-#define KEY_PRESSED	1
+#define GPIO_KEY	GPIO_P14
+#define KEY_PRESSED	0
 
 //#define GPIO_LED	GPIO_P03
 //#define LED_ON		1

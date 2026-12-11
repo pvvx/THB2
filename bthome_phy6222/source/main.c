@@ -347,8 +347,8 @@ const ioinit_cfg_t ioInit[] = {
 		{ GPIO_P09 , GPIO_PULL_UP }, // TX
 		{ GPIO_P10 , GPIO_PULL_UP }, // RX
 		{ GPIO_P11 , GPIO_PULL_UP }, // VBat
-		{ GPIO_P14 , GPIO_PULL_DOWN },
-		{ GPIO_P15 , GPIO_PULL_DOWN }, // Key HDP16
+		{ GPIO_P14 , GPIO_PULL_UP }, // Key HDP16
+		{ GPIO_P15 , GPIO_PULL_DOWN },
 		{ GPIO_P16 , GPIO_PULL_DOWN },
 		{ GPIO_P17 , GPIO_PULL_DOWN },
 		{ GPIO_P18 , GPIO_PULL_DOWN },
